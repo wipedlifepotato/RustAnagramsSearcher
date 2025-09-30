@@ -1,0 +1,11 @@
+[package]
+name = "anagrams"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hunspell="0.1.2"
+itertools="0.12"
+getopts = "0.2.24"
+num-traits = "0.2.19"
+num-bigint = "0.4.6"
